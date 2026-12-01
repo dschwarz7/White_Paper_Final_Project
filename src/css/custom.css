@@ -32,9 +32,9 @@
   --ifm-font-family-monospace: 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace;
  
   --ifm-font-color-base: var(--paper-ink);
-  --ifm-background-color: #D6EBFF;
-  --ifm-navbar-background-color: #C4E2FF;
-  --ifm-footer-background-color: #C4E2FF;
+  --ifm-background-color: #FFFFFF;
+  --ifm-navbar-background-color: #B3D9FF;
+  --ifm-footer-background-color: #B3D9FF;
  
 /** 
   * Here is where you find the font sizes. The base font is set to 17 pixels, and the rest are defined in relation to it. 
@@ -117,6 +117,12 @@
   font-family: var(--paper-sans);
   font-size: 0.85rem;
   color: var(--paper-muted);
+}
+
+/* Change side-bar color */
+
+.theme-doc-sidebar-container {
+  background-color: #D6EBFF;
 }
 
 /* Makes the TOC a little more elegant by including a hover effect */
