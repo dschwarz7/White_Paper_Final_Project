@@ -32,9 +32,9 @@
   --ifm-font-family-monospace: 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace;
  
   --ifm-font-color-base: var(--paper-ink);
-  --ifm-background-color: #ffffff;
-  --ifm-navbar-background-color: #ffffff;
-  --ifm-footer-background-color: #1c1e21;
+  --ifm-background-color: #D6EBFF;
+  --ifm-navbar-background-color: #C4E2FF;
+  --ifm-footer-background-color: #C4E2FF;
  
 /** 
   * Here is where you find the font sizes. The base font is set to 17 pixels, and the rest are defined in relation to it. 
