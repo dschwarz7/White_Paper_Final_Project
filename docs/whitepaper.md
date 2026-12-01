@@ -116,7 +116,7 @@ During the extended operating hours, 8% of Friday entries, 11% of Saturday entri
   title="Students Used the Added Weekend Hours"
   aria-label="Column chart"
   src="https://datawrapper.dwcdn.net/m6JMm/1/"
-  height="470"
+  height="450"
   scrolling="no"
   style={{ width: '100%', border: 'none' }}
   loading="lazy"
@@ -147,7 +147,7 @@ The researchers also examined how student seating preferences changed before and
   title="Sensors Reveal Room-by-Room Usage Patterns"
   aria-label="Grouped column chart"
   src="https://datawrapper.dwcdn.net/SIGgd/1/"
-  height="500"
+  height="470"
   scrolling="no"
   style={{ width: '100%', border: 'none' }}
   loading="lazy"
@@ -267,7 +267,7 @@ A centralized UCSB Library app can help students effectively find available seat
   title="Preferred Library App Features"
   aria-label="Bar chart"
   src="https://datawrapper.dwcdn.net/jAzmQ/2/"
-  height="270"
+  height="240"
   scrolling="no"
   style={{ width: '100%', border: 'none' }}
   loading="lazy"
