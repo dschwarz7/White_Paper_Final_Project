@@ -183,8 +183,6 @@ In addition to physical renovations and reorganization of space, another solutio
 
 Rutgers, the University of Texas at Dallas, and the University of Alabama at Birmingham offer examples of library apps that combine access to library accounts, resource information, and services. These examples show how students can find services through a single interface rather than visiting separate webpages. UAB, for example, provides account status, catalog searches, library events, research guides, and contact with librarians through its Library Mobile app.
 
---insert the image here--
-
 ### Additional Digital Services
 
 Another feature that could greatly benefit patrons is the ability to scan codes in order to check out library materials without having to visit the services desk. In addition to existing self-checkout machines, this feature would be especially useful when the services desk is closed, as it closes earlier than the library itself. Harvard University has implemented a standalone app for checking out library materials, and UCSB could integrate similar functionality into its own central app. The application could then provide reminders about upcoming loan due dates. Harvard University checkout app:
@@ -201,11 +199,29 @@ One potential approach to overcrowding is to reorganize selected areas of the li
 
 Addressing overcrowding at the UCSB Library requires additional steps than simply increasing the number of seats. It is important to understand which type of study environments the students prefer. Figure 10 shows that students most preferred a quiet environment to study, with 54.3% of participants selecting it. Following this, charging/outlets were preferred by 21.7%, and comfortable seating by 17.4%. The data suggest that maintaining quiet study environments should be an important factor when redesigning the library space. Converting areas of the library into group study spaces could improve group seating overall; taking away too many quiet study areas will conflict with the needs of the majority of students who rely on the quiet study areas.
 
---insert the image here--
+<iframe
+  title="Study Space Priorities"
+  aria-label="Bar chart"
+  src="https://datawrapper.dwcdn.net/ula1l/1/"
+  height="500"
+  scrolling="no"
+  style={{ width: '100%', border: 'none' }}
+  loading="lazy"
+></iframe>
 
 The current layout includes four quiet floors and three floors without the same quiet restrictions. Rather than immediately converting three quiet floors into social floors, the library could first identify underused or inefficient areas and test flexible furniture arrangements, using observed use and student feedback to decide whether any larger change would be appropriate.
 
 Students’ study habits show us the importance of having the option of different types of study spaces available. As shown in Figure 11, 39.1% of participants selected that they study alone, while 19.6% reported studying in groups more often, and 15.2% selected that they usually study in groups. Additionally, 17.4% of participants reported that they equally study alone and in groups. The findings suggest that the UCSB Library needs to include every student's study preference. Instead of removing quiet floors, UCSB can redesign the floor by incorporating designated areas for more collaborative group work while maintaining areas for quiet environments. The solution can improve the availability of group study spaces while not affecting students who prefer studying alone.
+
+<iframe
+  title="Individual vs. Group Studying"
+  aria-label="Bar chart"
+  src="https://datawrapper.dwcdn.net/1EOFJ/1/"
+  height="450"
+  scrolling="no"
+  style={{ width: '100%', border: 'none' }}
+  loading="lazy"
+></iframe>
 
 ### More Precise Occupancy Sensing
 Currently, the UCSB Library employs a real-time occupancy tracking system called Waitz, created by the company Occuspace. The system uses IoT sensors plugged into electrical outlets around the library, which determine crowd levels through Wi-Fi and Bluetooth signals from patron devices. The technology does not gather personal information from devices, and MAC addresses from radio signals are properly hashed, ensuring that privacy is maintained. The occupancy information is then displayed on screens around the library and can also be viewed through a Waitz mobile app.
@@ -249,6 +265,16 @@ As mentioned earlier, UCSB already has a Waitz app that tracks how busy various 
 
 A centralized UCSB Library app can help students effectively find available seating and use the library's resources efficiently. To get a better understanding on what features would best help students, survey participants were asked to rate the proposed app features on a five-point scale. As shown in Figure 14, real-time seating availability had the highest rating, with 97.8% of participants rating it a four or five. Following it were library hours at 84.8% and room reservations at 82.8%. The results from the data show that students prioritize planning their time at the library and locating resources. Applying these features to an application, UCSB can improve the process of finding an available seat, study rooms, and resources.
 
+<iframe
+  title="Preferred Library App Features"
+  aria-label="Bar chart"
+  src="https://datawrapper.dwcdn.net/jAzmQ/2/"
+  height="550"
+  scrolling="no"
+  style={{ width: '100%', border: 'none' }}
+  loading="lazy"
+></iframe>
+
 #### Core Features
 
 | Feature | Proposed Functionality |
@@ -267,10 +293,19 @@ A centralized UCSB Library app can help students effectively find available seat
 Our Figma prototype illustrates a possible user experience for exploring study spaces, checking seat availability, reserving rooms, and finding library services. Selected screens are included in Appendix A. They are design concepts, not a currently operating UCSB application.
 
 ![App prototype: home screens](/img/prototype1.png)
+![App prototype: room reservation](/img/prototype2.png)
 
 The benefits of a centralized library application are further supported by the students’ willingness to use it. Figure 17 shows that 69.6% of participants selected that they are somewhat likely or very likely to use the application. Specifically, 45.7% selected somewhat likely, while 23.9% selected very likely.
 
-![App prototype: room reservation](/img/prototype2.png)
+<iframe
+  title="Likelihood of App Adoption"
+  aria-label="Column chart"
+  src="https://datawrapper.dwcdn.net/uxQs8/1/"
+  height="500"
+  scrolling="no"
+  style={{ width: '100%', border: 'none' }}
+  loading="lazy"
+></iframe>
 
 Though this data does not guarantee that the respondents would use the application, it does allow us to see the interest among the respondents. Together with strong preferences in real-time seating availability and study room reservations, the data results support the development of the application to address challenges at the UCSB Library. Prioritizing features that were highly popular could help UCSB create an application to meet all students' needs and improve their use of the library’s resources.
 
