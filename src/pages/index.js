@@ -8,9 +8,8 @@ import Admonition from '@theme/Admonition';
 const PAPER_URL = '/paper/zombie';
  
 const takeaways = [
-  'Zombies are real. All the biological evidence points to their existence.',
-  'Our survey indicates that some Isla Vista residents are ill-prepared to face a zombie apocalypse.',
-  'Isla Vista needs to increase the purchase of small munitions and build a perimeter wall to protect our residents.',
+  'Reorganizing library space to create a more suitable study environment.',
+  'Developing a mobile app to make library features more convenient.',
 ];
  
 export default function Home() {
@@ -22,14 +21,16 @@ export default function Home() {
       <main className={styles.page}>
         <Link to={PAPER_URL} className={styles.titleLink}>
           <h1 className={styles.title}>
-            Defending our Home: Preparing Isla Vista for the Incoming Zombie Hordes
+            Rethinking the UCSB Library: Creating a Better Study Environment for Students
           </h1>
         </Link>
  
         <div className="byline">
-          <span><strong>Kenneth Smith</strong><br/>UC Santa Barbara</span>
-          <span><strong>J. M. Forester</strong><br/>Zombie Biology Institute</span>
-          <span><strong>Jim McHiggleteeth</strong><br/>Zombie Biology Institute</span>
+          <span><strong>Tad Broekaert</strong></span>
+          <span><strong>Julianna Flores</strong></span>
+          <span><strong>Kenneth Myrow</strong></span>
+          <span><strong>Dylan Schwarz</strong></span>
+          <span><strong>Jenna Liu</strong></span>
         </div><br />
         <Admonition type="note" title="Key Takeaways">
           <ul>
