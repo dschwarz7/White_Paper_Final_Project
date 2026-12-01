@@ -290,8 +290,11 @@ A centralized UCSB Library app can help students effectively find available seat
 
 Our Figma prototype illustrates a possible user experience for exploring study spaces, checking seat availability, reserving rooms, and finding library services. Selected screens are included in Appendix A. They are design concepts, not a currently operating UCSB application.
 
-![App prototype: home screens](/img/prototype1.png)
-![App prototype: room reservation](/img/prototype2.png)
+
+![UCSB Library App Prototype - Home and Explore](/img/library1.png)
+
+![UCSB Library App Prototype - Room Reservations](/img/library2.png)
+
 
 The benefits of a centralized library application are further supported by the students’ willingness to use it. Figure 17 shows that 69.6% of participants selected that they are somewhat likely or very likely to use the application. Specifically, 45.7% selected somewhat likely, while 23.9% selected very likely.
 
