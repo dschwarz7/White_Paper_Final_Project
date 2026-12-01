@@ -116,7 +116,7 @@ During the extended operating hours, 8% of Friday entries, 11% of Saturday entri
   title="Students Used the Added Weekend Hours"
   aria-label="Column chart"
   src="https://datawrapper.dwcdn.net/m6JMm/1/"
-  height="500"
+  height="470"
   scrolling="no"
   style={{ width: '100%', border: 'none' }}
   loading="lazy"
@@ -128,7 +128,7 @@ The same study found that between 15.91% and 17.73% of reserved study-room hours
   title="Study Rooms Were Booked During Added Hours"
   aria-label="Bar chart"
   src="https://datawrapper.dwcdn.net/sVgXf/1/"
-  height="150"
+  height="155"
   scrolling="no"
   style={{ width: '100%', border: 'none' }}
   loading="lazy"
@@ -215,7 +215,7 @@ Students’ study habits show us the importance of having the option of differen
   title="Individual vs. Group Studying"
   aria-label="Bar chart"
   src="https://datawrapper.dwcdn.net/1EOFJ/1/"
-  height="150"
+  height="130"
   scrolling="no"
   style={{ width: '100%', border: 'none' }}
   loading="lazy"
@@ -267,7 +267,7 @@ A centralized UCSB Library app can help students effectively find available seat
   title="Preferred Library App Features"
   aria-label="Bar chart"
   src="https://datawrapper.dwcdn.net/jAzmQ/2/"
-  height="350"
+  height="270"
   scrolling="no"
   style={{ width: '100%', border: 'none' }}
   loading="lazy"
