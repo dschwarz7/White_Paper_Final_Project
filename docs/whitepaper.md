@@ -170,8 +170,7 @@ Before the renovations, the library had limited spaces for students to work toge
 
 Following these improvements, the new group study rooms with monitor displays reported an average occupancy rate of 75%. This shows how the redesigned spaces were being used by students and highlights the demand for collaborative study environments.
 
-![Sam Houston State University renovated seating 1](/img/otherUni1.png) 
-![Sam Houston State University renovated seating 2](/img/otherUni2.png) 
+![Sam Houston State University renovated seating 1](/img/otherUni1.png)  ![Sam Houston State University renovated seating 2](/img/otherUni2.png) 
 
 These findings are relevant to UCSB because they show how universities can make better use of their existing library space without necessarily constructing a new building. By reorganizing study areas and providing more options for collaborative work, UCSB could potentially improve the availability of study spaces while accommodating different student needs.
 
