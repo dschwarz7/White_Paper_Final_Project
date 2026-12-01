@@ -56,7 +56,7 @@ Unavailable seating has become more apparent when analyzing how frequently stude
   title="Students Leaving Due to Seating"
   aria-label="Column chart"
   src="https://datawrapper.dwcdn.net/eMJbD/1/"
-  height="600"
+  height="400"
   scrolling="no"
   style={{ width: '75%', border: 'none', display: 'block' }}
   loading="lazy"
