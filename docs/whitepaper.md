@@ -1,17 +1,19 @@
 ---
-id: zombie
-title: Zombie White Paper
+id: library
+title: UCSB Library White Paper
 hide_title: true
 hide_table_of_contents: true
-description: "A white paper urging local government to prepare Isla Vista for a zombie outbreak, with a four-step plan, a cost analysis, and student survey results."
+description: "A white paper on improving the UCSB library environment, with a concrete plan based on research from other universities and UCSB student survey results."
 ---
 
-# Defending our Home: Preparing Isla Vista for the Incoming Zombie Hordes
+# Rethinking the UCSB Library
 
 <div className="byline">
-  <span>**Kenneth Smith**<br/>UC Santa Barbara</span>
-  <span>**J. M. Forester**<br/>Zombie Biology Institute</span>
-  <span>**Jim McHiggleteeth**<br/>Zombie Biology Institute</span>
+  <span>**Tad Broekaert**</span>
+  <span>**Julianna Flores**</span>
+  <span>**Kenneth Myrow**</span>
+  <span>**Dylan Schwarz**</span>
+  <span>**Jenna Liu**</span>
 </div>
 
 ## 1. Executive Summary {#executive}
@@ -160,7 +162,7 @@ At UCSB, the existing Waitz system already provides broad occupancy information;
 All in all, these studies demonstrate how other universities have addressed similar challenges involving study space, operating hours, and access to library information. The research provides a foundation for evaluating improvements at UCSB, particularly in making better use of existing seating, providing more flexible study hours, and improving access to library resources through technology. Solutions Implemented at Other Universities
 
 
-## 5. Solutions Implemented at Other Universities {#othersoloutions}
+## 5. Solutions Implemented at Other Universities {#othersolutions}
 
 ### Library Renovations
 
@@ -170,7 +172,8 @@ Before the renovations, the library had limited spaces for students to work toge
 
 Following these improvements, the new group study rooms with monitor displays reported an average occupancy rate of 75%. This shows how the redesigned spaces were being used by students and highlights the demand for collaborative study environments.
 
---insert the image here--
+![Sam Houston State University renovated seating 1](/img/otherUni1.png) 
+![Sam Houston State University renovated seating 2](/img/otherUni2.png) 
 
 These findings are relevant to UCSB because they show how universities can make better use of their existing library space without necessarily constructing a new building. By reorganizing study areas and providing more options for collaborative work, UCSB could potentially improve the availability of study spaces while accommodating different student needs.
 
@@ -186,7 +189,7 @@ Rutgers, the University of Texas at Dallas, and the University of Alabama at Bir
 
 Another feature that could greatly benefit patrons is the ability to scan codes in order to check out library materials without having to visit the services desk. In addition to existing self-checkout machines, this feature would be especially useful when the services desk is closed, as it closes earlier than the library itself. Harvard University has implemented a standalone app for checking out library materials, and UCSB could integrate similar functionality into its own central app. The application could then provide reminders about upcoming loan due dates. Harvard University checkout app:
 
---insert the image here--
+![Harvard University library check-out app interface](/img/harvardApp.png)
 
 ## 6. Proposed Plan for the UCSB Library {#proposedplan}
 
@@ -209,13 +212,17 @@ Currently, the UCSB Library employs a real-time occupancy tracking system called
 
 At the moment, occupancy sensing is split according to floor level, with the first two floors split into Oceanside and Mountainside. Grad study spaces are also tracked separately. Sections of the library for which occupancy is currently measured: (source: Julia Ong / Daily Nexus)
 
---insert the image here--
+![Current UCSB library sensing map](/img/libraryOld.png)
 
 This real-time tracking has been incredibly useful for students looking for study spaces. However, we believe that the system can be improved to be made even more specific. Many survey respondents expressed a desire for better ways to find available seating, proposing ideas such as “display[ing] seating numbers,” ways to “find [the] nearest seat from you that is unoccupied,” and a “library map paired with seating availability.”
 
 Therefore, to help students better navigate which locations in the library are less busy, we propose an expansion of the sensing system to make occupancy-tracking more precise. In addition to increasing the number of Waitz radio-frequency sensors, introducing another type of sensor that directly tracks bodies could allow for more precise live occupancy measurements. We have researched two types that would work well without compromising privacy.
 
 --insert the table here, idk how to yet lol--
+
+![Floor 1 of new proposed sensing map](</img/floor 1 ucsb library.png>)
+
+![Floor 2 of new proposed sensing map](</img/floor 2 ucsb library.png>)
 
 ### Temperature and Ventilation
 
@@ -242,11 +249,11 @@ A centralized UCSB Library app can help students effectively find available seat
 
 Our Figma prototype illustrates a possible user experience for exploring study spaces, checking seat availability, reserving rooms, and finding library services. Selected screens are included in Appendix A. They are design concepts, not a currently operating UCSB application.
 
---insert prototype images here--
+![App prototype: home screens](/img/prototype1.png)
 
 The benefits of a centralized library application are further supported by the students’ willingness to use it. Figure 17 shows that 69.6% of participants selected that they are somewhat likely or very likely to use the application. Specifically, 45.7% selected somewhat likely, while 23.9% selected very likely.
 
---insert images here--
+![App prototype: room reservation](/img/prototype2.png)
 
 Though this data does not guarantee that the respondents would use the application, it does allow us to see the interest among the respondents. Together with strong preferences in real-time seating availability and study room reservations, the data results support the development of the application to address challenges at the UCSB Library. Prioritizing features that were highly popular could help UCSB create an application to meet all students' needs and improve their use of the library’s resources.
 
