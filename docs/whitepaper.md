@@ -181,11 +181,15 @@ In addition to physical renovations and reorganization of space, another solutio
 
 Rutgers, the University of Texas at Dallas, and the University of Alabama at Birmingham offer examples of library apps that combine access to library accounts, resource information, and services. These examples show how students can find services through a single interface rather than visiting separate webpages. UAB, for example, provides account status, catalog searches, library events, research guides, and contact with librarians through its Library Mobile app.
 
+![Rutgers (left) and UT Dallas (right) library app interfaces](/img/otherApp.png)
+*Examples of library app interfaces from other universities*
+
 ### Additional Digital Services
 
 Another feature that could greatly benefit patrons is the ability to scan codes in order to check out library materials without having to visit the services desk. In addition to existing self-checkout machines, this feature would be especially useful when the services desk is closed, as it closes earlier than the library itself. Harvard University has implemented a standalone app for checking out library materials, and UCSB could integrate similar functionality into its own central app. The application could then provide reminders about upcoming loan due dates. Harvard University checkout app:
 
 ![Harvard University library check-out app interface](/img/harvardApp.png)
+*Harvard University's library check-out app*
 
 ## 6. Proposed Plan for the UCSB Library {#proposedplan}
 
