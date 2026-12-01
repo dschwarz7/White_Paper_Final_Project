@@ -17,8 +17,8 @@ const sidebars = {
   tutorialSidebar: [
     {
       type: 'doc',
-      id: 'zombie',
-      label: 'Defending our Home',
+      id: 'library',
+      label: 'Improving the UCSB Library',
       className: 'sidebar-paper-title',
     },
     {
