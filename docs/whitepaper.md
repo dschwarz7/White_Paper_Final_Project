@@ -218,11 +218,17 @@ This real-time tracking has been incredibly useful for students looking for stud
 
 Therefore, to help students better navigate which locations in the library are less busy, we propose an expansion of the sensing system to make occupancy-tracking more precise. In addition to increasing the number of Waitz radio-frequency sensors, introducing another type of sensor that directly tracks bodies could allow for more precise live occupancy measurements. We have researched two types that would work well without compromising privacy.
 
---insert the table here, idk how to yet lol--
+| Sensor Type | Advantages | Limitations |
+| :--- | :--- | :--- |
+| Passive infrared (PIR) | Lower equipment costs and power use; detects movement/heat changes near a desk. | Can miss a person who remains still for a long period. |
+| Time-of-flight (ToF) | Measures distance to objects and may remain effective when an occupant is relatively still. | Typically higher equipment costs and requires testing of placement and accuracy. |
+
 
 ![Floor 1 of new proposed sensing map](</img/floor 1 ucsb library.png>)
+*Floor 1 of our proposed sensing map*
 
 ![Floor 2 of new proposed sensing map](</img/floor 2 ucsb library.png>)
+*Floor 2 of our proposed sensing map*
 
 ### Temperature and Ventilation
 
@@ -243,7 +249,18 @@ As mentioned earlier, UCSB already has a Waitz app that tracks how busy various 
 
 A centralized UCSB Library app can help students effectively find available seating and use the library's resources efficiently. To get a better understanding on what features would best help students, survey participants were asked to rate the proposed app features on a five-point scale. As shown in Figure 14, real-time seating availability had the highest rating, with 97.8% of participants rating it a four or five. Following it were library hours at 84.8% and room reservations at 82.8%. The results from the data show that students prioritize planning their time at the library and locating resources. Applying these features to an application, UCSB can improve the process of finding an available seat, study rooms, and resources.
 
---insert core features table--
+#### Core Features
+
+| Feature | Proposed Functionality |
+| :--- | :--- |
+| Real-time seating availability | Display floor crowd levels and, where technically feasible, open seats in specific areas. |
+| Study-room reservations | Show available rooms and allow booking by time, capacity, floor, and room features. |
+| Library hours and alerts | Provide operating schedules, service updates, and optional closing reminders. |
+| Printing and technology | Link users to printing services and equipment-loan availability. |
+| Loans and course materials | Use UCSB authentication to display borrower services, holds, and loan reminders. |
+| Interactive library map | Combine floor navigation with measured crowding and, if feasible, noise and temperature indicators. |
+| Events and workshops | Surface library programming, research talks, and relevant workshops. |
+
 
 ### Prototype and Student Interest
 
@@ -286,12 +303,32 @@ The University should ultimately begin this process through a pilot that combine
 
 <div>
 
-[1] D. P. Hughes, S. B. Andersen, N. L. Hywel-Jones, W. Himaman, J. Billen, and J. J. Boomsma, "Behavioral mechanisms and morphological symptoms of zombie ants dying from fungal infection," *BMC Ecol.*, vol. 11, Art. no. 13, May 2011, doi: 10.1186/1472-6785-11-13.
+[1] Allen, F. R., & Moyer, M. (2021). A library seating census: Gathering seating occupancy data in an academic library to reveal furniture preferences and inform future planning. The Journal of Academic Librarianship, 47, 102427. https://doi.org/10.1016/j.acalib.2021.102427
 
-[2] P. Munz, I. Hudea, J. Imad, and R. J. Smith?, "When zombies attack!: Mathematical modelling of an outbreak of zombie infection," in *Infectious Disease Modelling Research Progress*, J. M. Tchuenche and C. Chiyaka, Eds. Hauppauge, NY, USA: Nova Science, 2009, pp. 133–150.
+[2] Harmon, G. J. C., & Sewell, K. (2024). Shifting temporal patterns in physical usage of a health sciences library following the extension of operational hours. Journal of the Medical Library Association, 112(4). https://doi.org/10.5195/jmla.2024.1812
 
-</div>
+[3] Izmir Tunahan, G., & Altamirano, H. (2022). Seating behaviour of students before and after the COVID-19 pandemic: Findings from occupancy monitoring with PIR sensors at the UCL Bartlett Library. International Journal of Environmental Research and Public Health, 19(20), 13255. https://doi.org/10.3390/ijerph192013255
 
-[^ivcsd]: Isla Vista is an unincorporated community, so it has no city council. The Community Services District's elected Board of Directors is the closest thing it has to one.
+[4] Wong, W. (2023, February 10). University libraries evolve to support future needs. EdTech: Focus on Higher Education. https://edtechmagazine.com/higher/article/2023/02/university-libraries-evolve-support-future-needs
 
-[^fungus]: The real *Ophiocordyceps unilateralis* infects carpenter ants. An infected ant leaves its colony, clamps its jaws onto a leaf vein, and dies there, and the fungus then grows out of its head to release spores onto new ants. Fortunately, it is not known to infect humans.
+[5] Nunnelley, G., & Ong, J. (2023, November 3). The best time to hit the books: Exploring occupancy trends in the UCSB Library. The Daily Nexus. https://dailynexus.com/2023-11-03/the-best-time-to-hit-the-books-exploring-occupancy-trends-in-the-ucsb-library/
+
+[6] UCSB Library. (n.d.). Floor plans & locations. https://www.library.ucsb.edu/visit/floor-plans-locations
+
+[7] Rutgers University Libraries. (n.d.). Library app. https://www.libraries.rutgers.edu/app
+
+[8] The University of Texas at Dallas Library. (n.d.). Library app. https://library.utdallas.edu/library-app/
+
+[9] UAB Libraries. (n.d.). New mobile app gives Blazers easy access to UAB Libraries services. https://library.uab.edu/about/news-and-events/announcements/new-mobile-app-gives-blazers-easy-access-to-uab-libraries-services
+
+[10] Harvard Library. (n.d.). Harvard Library Checkout: Self-checkout instructions. https://guides.library.harvard.edu/books/meescan
+
+[11] Occuspace. (n.d.). UCSB Waitz occupancy dashboard. https://waitz.io/ucsb
+
+[12] Adafruit Learning System. (n.d.). PIR passive infrared proximity motion sensor overview. https://learn.adafruit.com/pir-passive-infrared-proximity-motion-sensor/overview
+
+[13] Seeed Studio. (2020). What is a time-of-flight sensor and how does a ToF sensor work? https://www.seeedstudio.com/blog/2020/01/08/what-is-a-time-of-flight-sensor-and-how-does-a-tof-sensor-work/
+
+[14] WRIT 107T project team. (2026). UCSB Library study-space survey (n = 46) [Unpublished student survey]. University of California, Santa Barbara.
+
+
