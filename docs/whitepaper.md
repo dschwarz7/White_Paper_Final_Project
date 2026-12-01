@@ -9,11 +9,11 @@ description: "A white paper on improving the UCSB library environment, with a co
 # Rethinking the UCSB Library
 
 <div className="byline">
-  <span>**Tad Broekaert**</span>
-  <span>**Julianna Flores**</span>
-  <span>**Kenneth Myrow**</span>
-  <span>**Dylan Schwarz**</span>
-  <span>**Jenna Liu**</span>
+  <span>Tad Broekaert</span>
+  <span>Julianna Flores</span>
+  <span>Kenneth Myrow</span>
+  <span>Dylan Schwarz</span>
+  <span>Jenna Liu</span>
 </div>
 
 ## 1. Executive Summary {#executive}
