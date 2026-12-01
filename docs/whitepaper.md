@@ -68,8 +68,6 @@ Another main concern is the UCSB Library hours. Every student's schedule varies 
 
 Unavailable seating has become more apparent when analyzing how frequently students leave the library due to not finding an available place to . Figure 2 shows that 80.4% of participants reported leaving the library due to a lack of available seating. Additionally, 43.5% chose sometimes, 30.4% chose often, and 6.5% chose very often. The data shows that the shortage of seating is not just a small inconvenience but rather a problem for students using the library. Students who cannot locate open seating can be forced to relocate, reducing the time they have for their tasks. Figures 1 and 2 provide important insight into addressing seating availability and improving how students can locate open seating in the library.
 
--- insert the image here--
-
 ### Temperature and Ventilation
 
 The library's physical environment also presents challenges. Temperature control on certain floors fluctuates due to weather conditions in warmer months. These temperatures can make it hard for students to focus and study for longer periods of time. The library’s poor, inconsistent temperatures, paired with subpar ventilation, affect students' ability to study, especially on a crowded floor with others. Students who depend on the library to study may have few alternatives when faced with these issues. These problems make it difficult for students to study and remain productive in longer study sessions.
@@ -95,7 +93,7 @@ To take a deeper look at the student preferences, researchers completed 30 walkt
   title="Seat Design Changes How Space Is Used"
   aria-label="Bar chart"
   src="https://datawrapper.dwcdn.net/gMEdH/1/"
-  height="200"
+  height="150"
   scrolling="no"
   style={{ width: '100%', border: 'none' }}
   loading="lazy"
