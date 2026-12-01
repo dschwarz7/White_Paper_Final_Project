@@ -1,182 +1,159 @@
-/**
- * Infima is Docusaurus's built-in framework for CSS. All the "ifm" variables are playing around 
- * with the Docusaurus presets. I've added the paper variables to give you more control over the
- * look of your document. Experiment with the different variables to see what happens.
- */
 
-/* Here's how you import Google Fonts. You can add whatever you like to establish your document's look */
-
-@import url('https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;1,8..60,400&family=Source+Sans+3:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap');
-
-/* You can play around with the color scheme and fonts in this section of the document */
+/* =========================================
+   UCSB WHITE PAPER - UPDATED DESIGN
+   ========================================= */
 
 :root {
-  --paper-serif: 'Source Serif 4', Georgia, 'Times New Roman', serif;
-  --paper-sans: 'Source Sans 3', system-ui, -apple-system, sans-serif;
-  --paper-ink: #1c1e21;
-  --paper-muted: #606770;
-  --paper-rule: #e3e3e3;
-  --paper-inset: #f5f6f7;
-  --paper-accent: var(--ifm-color-primary);
- 
-  --ifm-color-primary: #2563eb;
-  --ifm-color-primary-dark: #1554e0;
-  --ifm-color-primary-darker: #1350d4;
-  --ifm-color-primary-darkest: #1042ae;
-  --ifm-color-primary-light: #3e75ed;
-  --ifm-color-primary-lighter: #4a7eee;
-  --ifm-color-primary-lightest: #7098f2;
- 
-  --ifm-font-family-base: var(--paper-serif);
-  --ifm-heading-font-family: var(--paper-serif);
-  --ifm-font-family-monospace: 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace;
- 
-  --ifm-font-color-base: var(--paper-ink);
+  --paper-teal: #123F42;
+  --paper-gold: #D2AC32;
+  --paper-muted: #737373;
+  --paper-rule: #C9C9C9;
+
+  --ifm-color-primary: #176F70;
+  --ifm-color-primary-dark: #146364;
+  --ifm-color-primary-darker: #125D5E;
+  --ifm-color-primary-darkest: #0F4B4C;
+  --ifm-color-primary-light: #1A7B7C;
+  --ifm-color-primary-lighter: #218687;
+  --ifm-color-primary-lightest: #49A5A5;
+
+  --ifm-navbar-background-color: #FFFFFF;
+  --ifm-footer-background-color: #F7F7F5;
   --ifm-background-color: #FFFFFF;
-  --ifm-navbar-background-color: #B3D9FF;
-  --ifm-footer-background-color: #B3D9FF;
- 
-/** 
-  * Here is where you find the font sizes. The base font is set to 17 pixels, and the rest are defined in relation to it. 
-  * The rem ("root em") values are multipliers. Here's how to interpret them: the font size for heading 1 is twice as large as the
-  * base font. 
-  */
- 
-  --ifm-line-height-base: 1.75;
-  --ifm-font-size-base: 17px;
-  --ifm-h1-font-size: 2rem;
-  --ifm-h2-font-size: 1.5rem;
-  --ifm-h3-font-size: 1.2rem;
-  --ifm-heading-font-weight: 600;
-  --ifm-heading-line-height: 1.3;
-}
- 
-/* Docusaurus allows you to automatically switch to dark mode, so all the nerds can read in their preferred color scheme. This sets the colors for all these elements. */
- 
-[data-theme='dark'] {
-  --paper-ink: #e3e3e3;
-  --paper-muted: #a8abb0;
-  --paper-rule: #3a3b3d;
-  --paper-inset: #2a2b2d;
-  --ifm-color-primary: #60a5fa;
-  --ifm-color-primary-dark: #3e92f9;
-  --ifm-color-primary-darker: #2e89f8;
-  --ifm-color-primary-darkest: #076deb;
-  --ifm-color-primary-light: #82b8fb;
-  --ifm-color-primary-lighter: #92c1fc;
-  --ifm-color-primary-lightest: #c5defd;
-  --ifm-background-color: #1b1b1d;
-  --ifm-navbar-background-color: #1b1b1d;
-  --ifm-footer-background-color: #242526;
-  --ifm-font-color-base: var(--paper-ink);
+
+  --ifm-font-color-base: #262626;
 }
 
-/* Formatting rules for the byline */
+/* Navigation */
 
-.byline {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 2.5rem;
-  font-family: var(--paper-sans);
-  font-size: 0.92rem;
-  line-height: 1.4;
+.navbar {
+  background: #FFFFFF;
+  box-shadow: none;
+  border-bottom: 1px solid #E5E5E5;
 }
 
-/* Sets the fonts for the navbar and footer titles as the defaut san serif font */
-
-.navbar__title,
-.footer__title {
-  font-family: var(--paper-sans);
+.navbar__title {
+  color: var(--paper-teal);
+  font-weight: 600;
 }
-
-/* Gets rid of the silly icons with the admonitions. If you'd like them to come back, just delete it. */
-
-.theme-admonition [class*='admonitionIcon'] {
-  display: none;
-}
-
-/* Makes the content fill its container, which is set by the article rule below */
-
-.markdown {
-  max-width: 100%;
-}
-
-/* Draws a rule and adds space above each new section heading */
-
-.markdown h2 {
-  margin-top: 2.75rem;
-  padding-top: 0.25rem;
-  border-top: 1px solid var(--paper-rule);
-}
-
-/* Establishes the formatting for the footnotes. */
-
-.footnotes {
-  margin-top: 3rem;
-  padding-top: 1rem;
-  font-family: var(--paper-sans);
-  font-size: 0.85rem;
-  color: var(--paper-muted);
-}
-
-/* Change side-bar color */
 
 .theme-doc-sidebar-container {
-  background-color: #D6EBFF;
+  background: #F7F9F8;
+  border-right: 1px solid #E5E5E5;
 }
 
-/* Makes the TOC a little more elegant by including a hover effect */
-
-.theme-doc-sidebar-menu .menu__link:hover {
-  background: var(--paper-inset);
-  color: var(--paper-ink);
-}
-
-/* Reformats the title from the Docusaurus defaults to de-emphasize its importance */
-
-.sidebar-paper-title > .menu__link {
-  background: transparent;
-  font-family: var(--paper-serif);
+.theme-doc-sidebar-menu .menu__link--active {
+  color: var(--paper-teal);
+  background: #E6F0EE;
   font-weight: 600;
-  font-size: 1rem;
-  color: var(--paper-ink);
-  white-space: normal;
-  line-height: 1.35;
-  padding-bottom: 0.6rem;
-  margin-bottom: 0.4rem;
-  border-bottom: 1px solid var(--paper-rule);
 }
 
-/* Allows you to print the document as a nice PDF */
+/* White paper body */
 
-@media print {
-  .navbar,
-  .theme-doc-sidebar-container,
-  .theme-doc-toc-desktop,
-  .theme-doc-footer,
-  .pagination-nav,
-  .footer,
-  .theme-doc-breadcrumbs,
-  .theme-back-to-top-button {
-    display: none;
+.theme-doc-markdown.markdown {
+  max-width: 960px;
+  margin-left: auto;
+  margin-right: auto;
+  min-width: 0;
+}
+
+.markdown p {
+  line-height: 1.85;
+}
+
+.markdown h2 {
+  color: var(--paper-teal);
+  margin-top: 3rem;
+  border-top: 1px solid #E2E2E2;
+  padding-top: 1rem;
+}
+
+/* =========================================
+   WHITE PAPER COVER
+   ========================================= */
+
+.ucsb-cover {
+  margin: 2rem 0 4rem;
+  padding-bottom: 3rem;
+  border-bottom: 1px solid #E4E4E4;
+}
+
+.ucsb-cover__university {
+  color: var(--paper-gold);
+  font-family: var(--paper-sans);
+  font-size: 0.95rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  margin-bottom: 1.1rem;
+}
+
+.ucsb-cover h1 {
+  color: var(--paper-teal);
+  font-family: var(--paper-sans);
+  font-size: clamp(2rem, 4vw, 3.1rem);
+  font-weight: 500;
+  line-height: 1.15;
+  margin-bottom: 1.5rem;
+}
+
+.ucsb-cover__divider {
+  height: 1px;
+  background: #AFAFAF;
+  margin: 1.7rem 0 1rem;
+}
+
+.ucsb-cover__subtitle {
+  color: #666666;
+  font-family: var(--paper-sans);
+  font-size: clamp(1.15rem, 2vw, 1.55rem);
+  font-style: italic;
+  font-weight: 400;
+  margin-bottom: 3.5rem;
+}
+
+.ucsb-cover__image {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: 0;
+  margin-bottom: 3.5rem;
+}
+
+.ucsb-cover__type {
+  font-family: var(--paper-sans);
+  color: #17608A;
+  font-size: 1rem;
+  font-weight: 700;
+  margin-bottom: 0.2rem;
+}
+
+.ucsb-cover__course {
+  font-family: var(--paper-serif);
+  font-size: 1.1rem;
+  margin-bottom: 1rem;
+}
+
+.ucsb-cover__authors {
+  color: var(--paper-muted);
+  font-family: var(--paper-serif);
+  font-size: 0.95rem;
+  line-height: 1.8;
+}
+
+/* Keep the design readable on phones */
+
+@media (max-width: 768px) {
+  .ucsb-cover {
+    margin-top: 1rem;
   }
 
-  /* Some stylistic fixes that override the Docusaurus defaults. */
-
-  .main-wrapper,
-  article {
-    max-width: 100%;
+  .ucsb-cover__subtitle {
+    margin-bottom: 2rem;
   }
 
-  .markdown {
-    max-width: 100%;
-    font-size: 12pt;
+  .ucsb-cover__image {
+    margin-bottom: 2rem;
   }
-
-  a {
-    color: inherit;
-  }
-
-  };
-  
-
+}
