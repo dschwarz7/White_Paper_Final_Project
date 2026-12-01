@@ -128,7 +128,7 @@ The same study found that between 15.91% and 17.73% of reserved study-room hours
   title="Study Rooms Were Booked During Added Hours"
   aria-label="Bar chart"
   src="https://datawrapper.dwcdn.net/sVgXf/1/"
-  height="450"
+  height="150"
   scrolling="no"
   style={{ width: '100%', border: 'none' }}
   loading="lazy"
@@ -201,7 +201,7 @@ Addressing overcrowding at the UCSB Library requires additional steps than simpl
   title="Study Space Priorities"
   aria-label="Bar chart"
   src="https://datawrapper.dwcdn.net/ula1l/1/"
-  height="500"
+  height="150"
   scrolling="no"
   style={{ width: '100%', border: 'none' }}
   loading="lazy"
@@ -215,7 +215,7 @@ Students’ study habits show us the importance of having the option of differen
   title="Individual vs. Group Studying"
   aria-label="Bar chart"
   src="https://datawrapper.dwcdn.net/1EOFJ/1/"
-  height="450"
+  height="150"
   scrolling="no"
   style={{ width: '100%', border: 'none' }}
   loading="lazy"
@@ -267,7 +267,7 @@ A centralized UCSB Library app can help students effectively find available seat
   title="Preferred Library App Features"
   aria-label="Bar chart"
   src="https://datawrapper.dwcdn.net/jAzmQ/2/"
-  height="550"
+  height="350"
   scrolling="no"
   style={{ width: '100%', border: 'none' }}
   loading="lazy"
@@ -299,7 +299,7 @@ The benefits of a centralized library application are further supported by the s
   title="Likelihood of App Adoption"
   aria-label="Column chart"
   src="https://datawrapper.dwcdn.net/uxQs8/1/"
-  height="500"
+  height="150"
   scrolling="no"
   style={{ width: '100%', border: 'none' }}
   loading="lazy"
