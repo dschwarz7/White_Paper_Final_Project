@@ -331,4 +331,4 @@ The University should ultimately begin this process through a pilot that combine
 
 [14] WRIT 107T project team. (2026). UCSB Library study-space survey (n = 46) [Unpublished student survey]. University of California, Santa Barbara.
 
-
+</div>
