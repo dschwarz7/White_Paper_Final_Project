@@ -32,7 +32,7 @@ Navigating college can easily be an overwhelming experience. Students have to na
 
 Overcrowding at the UCSB Library brings two related questions to mind: how much study space is actually available, and does that space meet the needs of students? A student prepping for an exam may just need a quiet desk, while a group of classmates working together through a problem set may need a space where they can converse with each other. An open seat on a quiet floor may help the first student but won’t do much for the group. Library hours, room reservations, and uncomfortable temperatures can further narrow students’ options by affecting when they can use the space and how long they can comfortably stay there.
 
-This white paper examines how overcrowding affects UCSB students’ ability to find suitable study space at the UCSB Library. It considers whether adjusting the balance of quiet and collaborative spaces could better serve students during busy periods. It also explores how a centralized library app could help students reserve a study room more easily, check seating availability, and confirm operating hours before making a trip to the library. Alongside these proposals, the paper looks into possible temperature control methods and explores how other universities and programs have combatted this issue. The ultimate goal is to identify practical ways for UCSB to make its existing study spaces easier to find and use when students need them most. Problems with the UCSB Library
+This white paper examines how overcrowding affects UCSB students’ ability to find suitable study space at the UCSB Library. These results represent responses from 46 UCSB students and should be understood as feedback from this sample, rather than a statistically representative estimate of the entire student population. It considers whether adjusting the balance of quiet and collaborative spaces could better serve students during busy periods. It also explores how a centralized library app could help students reserve a study room more easily, check seating availability, and confirm operating hours before making a trip to the library. Alongside these proposals, the paper looks into possible temperature control methods and explores how other universities and programs have combatted this issue. The ultimate goal is to identify practical ways for UCSB to make its existing study spaces easier to find and use when students need them most.
 
 ## 3. Current Challenges at the UCSB Library {#challenges}
 ### Overcrowding and Limited Study Space 
@@ -76,8 +76,6 @@ The library's physical environment also presents challenges. Temperature control
 Reserving study rooms can be challenging for students who study in groups or collaborate on projects. During busy time periods, these group study locations can be difficult to find available. Students might have trouble finding an available location to study in a group, with conflicting schedules reducing group productivity. Limited study room availability can make it difficult for students to secure private spaces for presentations, discussions, and group projects.
 
 The issues presented show how overcrowding, operating hours, uncomfortable temperatures, and difficulties with reserving study rooms can negatively affect students at the UCSB Library. These problems are important to address during the academic period and rely on resources being available and students being comfortable. Understanding these problems is important to determine how effectively the UCSB Library meets students' needs.
-
-Survey context: These results represent responses from 46 UCSB students and should be understood as feedback from this sample, rather than a statistically representative estimate of the entire student population.
 
 
 ## 4. Similar Problems at Other Universities {#similarproblems}
@@ -337,6 +335,15 @@ Our proposed solutions address both the physical study environment as well as th
 
 The University should ultimately begin this process through a pilot that combines small seating adjustments mentioned above with an initial app release debuting several of the services. This approach would allow the university to test technical reliability, understand costs, and gather student feedback before launching a full scale project. One of the key factors to look out for would be adjustments to the quiet floors, as per the data, quiet environments were the highest study space priority. Success should be measured through student satisfaction and the effective use of library resources. Through the help of students and a positively engaged staff, the UCSB Library can become the go-to place for studying.
 
+## Appendix {#appendix}
+
+### Survey Methodology
+
+To better understand UCSB student’s experiences with the library, we conducted a survey that yielded 46 responses. The survey focused on barriers to library use, study preferences, and interests in potential improvements to library services.
+
+Participants were surveyed regarding multiple issues, including unavailable seating, noise, distance, temperature and ventilation, and operating hours. Additional questions addressed how frequently students left the library due to a lack of seating, whether they typically studied in groups or alone, and which features they valued most in a study space. The last key aspect garnered feedback on students’ opinion of a centralized library app. They rated the usefulness of a potential app on a 5 point scale, and indicated how likely they would be to use such an application. Written responses from different participants also provided suggestions for improving access to seating and library information.
+
+Results were ultimately summarized using response percentages and presented through various figures throughout the white paper. They helped highlight common concerns and preferences from our respondents. These findings helped inform our recommendations regarding seating arrangements, occupancy tracking, and app functionality. However, the survey sample was quite small and should not be interpreted as fully representative of the entire UCSB student population. Ultimately, the findings provided preliminary student feedback to consider alongside research from other universities in the future assessment of library conditions.
 
 ### References {#references}
 
